@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Backend is the user's own Supabase project, reached from the browser/SSR with the publishable key in `src/config/backend.ts`; all access control lives in RLS (`docs/supabase-setup.sql`). Why: user chose external Supabase over Lovable Cloud.
+- Schema changes go into `docs/supabase-setup.sql` (idempotent) for the user to run; no migration tool is available. Why: no managed DB.
+- Public reads go through `src/lib/content.ts`, which returns `src/content/sample.ts` when the backend is not configured. Why: site must work and be honest before keys arrive.
+- Public forms go through `submitToTable` in `src/lib/submit.ts` (zod + honeypot + timing) and insert-only RLS. Why: private submissions must never be readable by visitors.
+- Admin CRUD is config-driven in `src/components/admin/entities.ts`. Why: one form/table engine for every content type.
