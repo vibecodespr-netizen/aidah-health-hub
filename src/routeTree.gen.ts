@@ -10,33 +10,232 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AskAidahRouteImport } from './routes/ask-aidah'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DirectoryRouteImport } from './routes/directory'
+import { Route as DisclaimerRouteImport } from './routes/disclaimer'
+import { Route as MythVsFactRouteImport } from './routes/myth-vs-fact'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ResourcesRouteImport } from './routes/resources'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as VerifyRouteImport } from './routes/verify'
+import { Route as WatchAndLearnRouteImport } from './routes/watch-and-learn'
+import { Route as WorkWithAidahRouteImport } from './routes/work-with-aidah'
+import { Route as HealthHubIndexRouteImport } from './routes/health-hub.index'
+import { Route as HealthHubSlugRouteImport } from './routes/health-hub.$slug'
+import { Route as TopicsSlugRouteImport } from './routes/topics.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AskAidahRoute = AskAidahRouteImport.update({
+  id: '/ask-aidah',
+  path: '/ask-aidah',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DirectoryRoute = DirectoryRouteImport.update({
+  id: '/directory',
+  path: '/directory',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DisclaimerRoute = DisclaimerRouteImport.update({
+  id: '/disclaimer',
+  path: '/disclaimer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MythVsFactRoute = MythVsFactRouteImport.update({
+  id: '/myth-vs-fact',
+  path: '/myth-vs-fact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResourcesRoute = ResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VerifyRoute = VerifyRouteImport.update({
+  id: '/verify',
+  path: '/verify',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WatchAndLearnRoute = WatchAndLearnRouteImport.update({
+  id: '/watch-and-learn',
+  path: '/watch-and-learn',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkWithAidahRoute = WorkWithAidahRouteImport.update({
+  id: '/work-with-aidah',
+  path: '/work-with-aidah',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HealthHubIndexRoute = HealthHubIndexRouteImport.update({
+  id: '/health-hub/',
+  path: '/health-hub/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HealthHubSlugRoute = HealthHubSlugRouteImport.update({
+  id: '/health-hub/$slug',
+  path: '/health-hub/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TopicsSlugRoute = TopicsSlugRouteImport.update({
+  id: '/topics/$slug',
+  path: '/topics/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/ask-aidah': typeof AskAidahRoute
+  '/contact': typeof ContactRoute
+  '/directory': typeof DirectoryRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/myth-vs-fact': typeof MythVsFactRoute
+  '/privacy': typeof PrivacyRoute
+  '/resources': typeof ResourcesRoute
+  '/terms': typeof TermsRoute
+  '/verify': typeof VerifyRoute
+  '/watch-and-learn': typeof WatchAndLearnRoute
+  '/work-with-aidah': typeof WorkWithAidahRoute
+  '/health-hub/$slug': typeof HealthHubSlugRoute
+  '/topics/$slug': typeof TopicsSlugRoute
+  '/health-hub/': typeof HealthHubIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/ask-aidah': typeof AskAidahRoute
+  '/contact': typeof ContactRoute
+  '/directory': typeof DirectoryRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/myth-vs-fact': typeof MythVsFactRoute
+  '/privacy': typeof PrivacyRoute
+  '/resources': typeof ResourcesRoute
+  '/terms': typeof TermsRoute
+  '/verify': typeof VerifyRoute
+  '/watch-and-learn': typeof WatchAndLearnRoute
+  '/work-with-aidah': typeof WorkWithAidahRoute
+  '/health-hub/$slug': typeof HealthHubSlugRoute
+  '/topics/$slug': typeof TopicsSlugRoute
+  '/health-hub': typeof HealthHubIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/ask-aidah': typeof AskAidahRoute
+  '/contact': typeof ContactRoute
+  '/directory': typeof DirectoryRoute
+  '/disclaimer': typeof DisclaimerRoute
+  '/myth-vs-fact': typeof MythVsFactRoute
+  '/privacy': typeof PrivacyRoute
+  '/resources': typeof ResourcesRoute
+  '/terms': typeof TermsRoute
+  '/verify': typeof VerifyRoute
+  '/watch-and-learn': typeof WatchAndLearnRoute
+  '/work-with-aidah': typeof WorkWithAidahRoute
+  '/health-hub/$slug': typeof HealthHubSlugRoute
+  '/topics/$slug': typeof TopicsSlugRoute
+  '/health-hub/': typeof HealthHubIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/ask-aidah'
+    | '/contact'
+    | '/directory'
+    | '/disclaimer'
+    | '/myth-vs-fact'
+    | '/privacy'
+    | '/resources'
+    | '/terms'
+    | '/verify'
+    | '/watch-and-learn'
+    | '/work-with-aidah'
+    | '/health-hub/$slug'
+    | '/topics/$slug'
+    | '/health-hub/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/ask-aidah'
+    | '/contact'
+    | '/directory'
+    | '/disclaimer'
+    | '/myth-vs-fact'
+    | '/privacy'
+    | '/resources'
+    | '/terms'
+    | '/verify'
+    | '/watch-and-learn'
+    | '/work-with-aidah'
+    | '/health-hub/$slug'
+    | '/topics/$slug'
+    | '/health-hub'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/ask-aidah'
+    | '/contact'
+    | '/directory'
+    | '/disclaimer'
+    | '/myth-vs-fact'
+    | '/privacy'
+    | '/resources'
+    | '/terms'
+    | '/verify'
+    | '/watch-and-learn'
+    | '/work-with-aidah'
+    | '/health-hub/$slug'
+    | '/topics/$slug'
+    | '/health-hub/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AskAidahRoute: typeof AskAidahRoute
+  ContactRoute: typeof ContactRoute
+  DirectoryRoute: typeof DirectoryRoute
+  DisclaimerRoute: typeof DisclaimerRoute
+  MythVsFactRoute: typeof MythVsFactRoute
+  PrivacyRoute: typeof PrivacyRoute
+  ResourcesRoute: typeof ResourcesRoute
+  TermsRoute: typeof TermsRoute
+  VerifyRoute: typeof VerifyRoute
+  WatchAndLearnRoute: typeof WatchAndLearnRoute
+  WorkWithAidahRoute: typeof WorkWithAidahRoute
+  HealthHubSlugRoute: typeof HealthHubSlugRoute
+  TopicsSlugRoute: typeof TopicsSlugRoute
+  HealthHubIndexRoute: typeof HealthHubIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +247,131 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ask-aidah': {
+      id: '/ask-aidah'
+      path: '/ask-aidah'
+      fullPath: '/ask-aidah'
+      preLoaderRoute: typeof AskAidahRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/directory': {
+      id: '/directory'
+      path: '/directory'
+      fullPath: '/directory'
+      preLoaderRoute: typeof DirectoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/disclaimer': {
+      id: '/disclaimer'
+      path: '/disclaimer'
+      fullPath: '/disclaimer'
+      preLoaderRoute: typeof DisclaimerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/myth-vs-fact': {
+      id: '/myth-vs-fact'
+      path: '/myth-vs-fact'
+      fullPath: '/myth-vs-fact'
+      preLoaderRoute: typeof MythVsFactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources': {
+      id: '/resources'
+      path: '/resources'
+      fullPath: '/resources'
+      preLoaderRoute: typeof ResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/verify': {
+      id: '/verify'
+      path: '/verify'
+      fullPath: '/verify'
+      preLoaderRoute: typeof VerifyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/watch-and-learn': {
+      id: '/watch-and-learn'
+      path: '/watch-and-learn'
+      fullPath: '/watch-and-learn'
+      preLoaderRoute: typeof WatchAndLearnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work-with-aidah': {
+      id: '/work-with-aidah'
+      path: '/work-with-aidah'
+      fullPath: '/work-with-aidah'
+      preLoaderRoute: typeof WorkWithAidahRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/health-hub/': {
+      id: '/health-hub/'
+      path: '/health-hub'
+      fullPath: '/health-hub/'
+      preLoaderRoute: typeof HealthHubIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/health-hub/$slug': {
+      id: '/health-hub/$slug'
+      path: '/health-hub/$slug'
+      fullPath: '/health-hub/$slug'
+      preLoaderRoute: typeof HealthHubSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/topics/$slug': {
+      id: '/topics/$slug'
+      path: '/topics/$slug'
+      fullPath: '/topics/$slug'
+      preLoaderRoute: typeof TopicsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AskAidahRoute: AskAidahRoute,
+  ContactRoute: ContactRoute,
+  DirectoryRoute: DirectoryRoute,
+  DisclaimerRoute: DisclaimerRoute,
+  MythVsFactRoute: MythVsFactRoute,
+  PrivacyRoute: PrivacyRoute,
+  ResourcesRoute: ResourcesRoute,
+  TermsRoute: TermsRoute,
+  VerifyRoute: VerifyRoute,
+  WatchAndLearnRoute: WatchAndLearnRoute,
+  WorkWithAidahRoute: WorkWithAidahRoute,
+  HealthHubSlugRoute: HealthHubSlugRoute,
+  TopicsSlugRoute: TopicsSlugRoute,
+  HealthHubIndexRoute: HealthHubIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
