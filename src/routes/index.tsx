@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Activity, Apple, Baby, Brain, Droplets, HeartPulse, Pill, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ArticleCard, Placeholder, ResourceCard, RouteError, RouteNotFound, SectionHeading, VideoCard } from "@/components/site/parts";
+import { NewsletterForm } from "@/components/site/forms";
 import { services, site } from "@/config/site";
 import { getArticles, getCategories, getResources, getVideos } from "@/lib/content";
 import { seo } from "@/lib/seo";
@@ -116,15 +117,17 @@ function Home() {
         </div>
       </section>
 
-      <section className="shell py-16 sm:py-24">
-        <div className="grid gap-8 rounded-xl bg-coral-soft p-8 sm:p-12 lg:grid-cols-2 lg:items-center">
+      <section id="newsletter" className="shell py-16 sm:py-24">
+        <div className="grid gap-8 rounded-xl bg-coral-soft p-8 sm:p-12 lg:grid-cols-2 lg:items-start">
           <div>
             <p className="eyebrow">Newsletter</p>
             <h2 className="mt-3 text-3xl sm:text-4xl">Health updates, straight to you</h2>
+            <p className="mt-4 max-w-md text-foreground/80">
+              Occasional, plain-language health education. No spam, no selling your details.
+            </p>
           </div>
           <div>
-            <p className="text-foreground/80">Newsletter sign-up opens soon. Until then, you are welcome to write to Aidah directly — your address is used only to reply to you.</p>
-            <Button asChild className="mt-5"><a href={`mailto:${site.contacts.brandEmail}?subject=Newsletter`}>Email to join the list</a></Button>
+            <NewsletterForm />
           </div>
         </div>
       </section>
