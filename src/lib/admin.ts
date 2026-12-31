@@ -1,6 +1,10 @@
 import { supabase } from "./supabase";
 
-export type Profile = { id: string; email: string | null; role: "member" | "editor" | "reviewer" | "admin" };
+export type Profile = {
+  id: string;
+  email: string | null;
+  role: "member" | "editor" | "reviewer" | "admin";
+};
 
 export async function getSession() {
   if (!supabase) return null;
@@ -17,7 +21,8 @@ export async function getMyProfile(): Promise<Profile | null> {
     .select("id,email,role")
     .eq("id", session.user.id)
     .maybeSingle();
-  if (error || !data) return { id: session.user.id, email: session.user.email ?? null, role: "member" };
+  if (error || !data)
+    return { id: session.user.id, email: session.user.email ?? null, role: "member" };
   return data as Profile;
 }
 
