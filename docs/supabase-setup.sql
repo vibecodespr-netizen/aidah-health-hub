@@ -78,7 +78,7 @@ create table if not exists public.articles (
   intro text not null default '',
   body text not null default '',
   key_takeaways text[] not null default '{}',
-  references jsonb not null default '[]',
+  "references" jsonb not null default '[]'::jsonb,
   author text not null default 'Aidah Munzatsi',
   medical_reviewer text,
   image_url text,
@@ -117,7 +117,7 @@ create table if not exists public.resources (
   file_url text,
   is_available boolean not null default false,
   is_paid boolean not null default false,
-  price_cents integer,
+  price_cents integer,a
   currency text not null default 'KES',
   published_at date,
   status text not null default 'draft' check (status in ('draft', 'published')),
