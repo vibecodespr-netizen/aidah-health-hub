@@ -117,7 +117,7 @@ create table if not exists public.resources (
   file_url text,
   is_available boolean not null default false,
   is_paid boolean not null default false,
-  price_cents integer,a
+  price_cents integer,
   currency text not null default 'KES',
   published_at date,
   status text not null default 'draft' check (status in ('draft', 'published')),
