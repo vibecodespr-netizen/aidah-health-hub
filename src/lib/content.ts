@@ -50,6 +50,23 @@ export function categoryName(categories: Category[], slug: string): string {
   return categories.find((c) => c.slug === slug)?.name ?? "Health";
 }
 
+/** Bespoke editorial illustrations used whenever no custom uploaded image exists. */
+export function categoryImage(slug: string): string {
+  switch (slug) {
+    case "menstrual-health":
+      return "/images/health/menstrual-health.svg";
+    case "hiv-prevention":
+      return "/images/health/hiv-prevention.svg";
+    case "contraception":
+      return "/images/health/contraception.svg";
+    case "sexual-reproductive-health":
+    case "maternal-child-health":
+      return "/images/health/sexual-reproductive-health.svg";
+    default:
+      return "/images/health/general-wellness.svg";
+  }
+}
+
 export function formatDate(iso: string | null): string {
   if (!iso) return "—";
   const d = new Date(iso);

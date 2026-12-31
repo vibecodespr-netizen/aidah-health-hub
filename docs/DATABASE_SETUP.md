@@ -49,6 +49,21 @@ on conflict (id) do update
 - Verify only admin/editor/reviewer can update content/submissions.
 - Storage: `report-evidence` bucket is private; only admins can read objects.
 
+## Editorial illustration fallback paths
+Bespoke topic illustrations live in `public/images/health/` (`menstrual-health.svg`, `hiv-prevention.svg`, `contraception.svg`, `sexual-reproductive-health.svg`, `general-wellness.svg`). The UI automatically uses the matching illustration whenever an article, video, or guide has no custom uploaded image.
+
+The articles column in this project's schema is `image_url` (not `featured_image_url`). To fill missing images on existing seeded articles, run in SQL Editor:
+
+```sql
+update public.articles set image_url = '/images/health/menstrual-health.svg'
+  where slug = 'understanding-your-menstrual-cycle-and-ovulation' and (image_url is null or image_url = '');
+update public.articles set image_url = '/images/health/hiv-prevention.svg'
+  where slug in ('pep-vs-prep-hiv-prevention-options-in-kenya', 'preparing-for-an-hiv-test-what-to-expect')
+    and (image_url is null or image_url = '');
+update public.articles set image_url = '/images/health/contraception.svg'
+  where slug = 'choosing-a-contraceptive-method-questions-to-ask-your-provider' and (image_url is null or image_url = '');
+```
+
 ## Known schema notes
 - `articles.references` is quoted in SQL because `REFERENCES` is a SQL keyword.
 - `clinics.verification_status` supports `pending_verification | unverified | verified` (public site shows only `verified` + `published`).

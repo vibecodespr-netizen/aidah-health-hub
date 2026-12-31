@@ -356,4 +356,28 @@ select 'Kenyatta National Hospital — relevant youth/reproductive health servic
   'pending_verification', 'Verify exact clinic/service name, location and contacts against official KNH source.', 'draft'
 where not exists (select 1 from public.clinics where name = 'Kenyatta National Hospital — relevant youth/reproductive health service (to verify)');
 
+-- Editorial category illustration fallbacks (safe/idempotent). Only fills missing images.
+update public.articles set image_url = '/images/health/menstrual-health.svg'
+  where slug = 'understanding-your-menstrual-cycle-and-ovulation' and (image_url is null or image_url = '');
+update public.articles set image_url = '/images/health/hiv-prevention.svg'
+  where slug = 'pep-vs-prep-hiv-prevention-options-in-kenya' and (image_url is null or image_url = '');
+update public.articles set image_url = '/images/health/contraception.svg'
+  where slug = 'choosing-a-contraceptive-method-questions-to-ask-your-provider' and (image_url is null or image_url = '');
+update public.articles set image_url = '/images/health/hiv-prevention.svg'
+  where slug = 'preparing-for-an-hiv-test-what-to-expect' and (image_url is null or image_url = '');
+
+-- Proposed video entries: use topic illustration until a real verified YouTube thumbnail/ID exists.
+update public.videos set thumbnail_url = '/images/health/hiv-prevention.svg'
+  where title = 'PEP and PrEP Explained: HIV Prevention Beyond Condoms' and (thumbnail_url is null or thumbnail_url = '');
+update public.videos set thumbnail_url = '/images/health/contraception.svg'
+  where title = 'Femiplan Pills: How to Use, Benefits and Side Effects' and (thumbnail_url is null or thumbnail_url = '');
+update public.videos set thumbnail_url = '/images/health/menstrual-health.svg'
+  where title = 'Menstrual Cycle Explained: Understanding Your Monthly Period' and (thumbnail_url is null or thumbnail_url = '');
+update public.videos set thumbnail_url = '/images/health/menstrual-health.svg'
+  where title = 'How to Use a Menstrual Cup: Folding, Inserting and Cleaning' and (thumbnail_url is null or thumbnail_url = '');
+update public.videos set thumbnail_url = '/images/health/hiv-prevention.svg'
+  where title = 'Oral HIV Self-Test Explained: How to Test Without Blood' and (thumbnail_url is null or thumbnail_url = '');
+update public.videos set thumbnail_url = '/images/health/general-wellness.svg'
+  where title = 'Diabetes and Sexual Health: What Men and Women Should Know' and (thumbnail_url is null or thumbnail_url = '');
+
 commit;
