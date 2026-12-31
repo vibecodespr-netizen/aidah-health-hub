@@ -19,6 +19,21 @@ function Page() {
       title="Partner on health communication that reaches people"
       lead="Public speaking and keynotes, panel moderation, health awareness campaigns, digital health communication, media training, public health communications consultancy, and brand and NGO partnerships."
     >
+      <figure className="not-prose overflow-hidden rounded-xl border border-border bg-card">
+        <img
+          src="/images/aidah/aidah-podcast.jpg"
+          alt="Aidah Munzatsi during a media conversation"
+          width={480}
+          height={640}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[4/5] w-full object-cover object-[center_20%] sm:aspect-[16/9] sm:object-[center_25%]"
+        />
+        <figcaption className="px-4 py-3 text-xs text-muted-foreground">
+          Media/conversation moment (temporary preview image — pending final sign-off).
+        </figcaption>
+      </figure>
+
       <h2>Send an enquiry</h2>
       <p>
         Share a few details and Aidah will get back to you using the contact information you

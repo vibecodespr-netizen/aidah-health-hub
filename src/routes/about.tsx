@@ -25,6 +25,21 @@ function Page() {
         credential, affiliation, award or statistic until Aidah approves it.
       </Notice>
 
+      <figure className="not-prose overflow-hidden rounded-xl border border-border bg-card">
+        <img
+          src="/images/aidah/aidah-munzatsi-portrait.jpg"
+          alt="Aidah Munzatsi, Kenyan health communicator and journalist"
+          width={607}
+          height={670}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[4/5] w-full object-cover object-[center_18%] sm:aspect-[5/4] sm:object-[center_20%]"
+        />
+        <figcaption className="px-4 py-3 text-xs text-muted-foreground">
+          Temporary preview image — pending final sign-off.
+        </figcaption>
+      </figure>
+
       <p className="font-display text-2xl text-primary">{bio.headline}</p>
 
       <h2>Professional roles (proposed)</h2>
@@ -57,6 +72,29 @@ function Page() {
         A downloadable approved biography will be made available here once supplied and confirmed.
         No file is published until approved.
       </p>
+
+      <h2>Media moments</h2>
+      <p className="text-sm text-muted-foreground">Preview images — pending final sign-off.</p>
+      <div className="not-prose mt-4 grid gap-4 sm:grid-cols-3">
+        {[
+          { src: "/images/aidah/aidah-media-1.jpg", alt: "Aidah Munzatsi portrait preview", w: 387, h: 516 },
+          { src: "/images/aidah/aidah-media-2.jpg", alt: "Aidah Munzatsi portrait preview", w: 335, h: 597 },
+          { src: "/images/aidah/aidah-media-3.jpg", alt: "Aidah Munzatsi portrait preview", w: 363, h: 550 },
+        ].map((img) => (
+          <figure key={img.src} className="overflow-hidden rounded-xl border border-border bg-card">
+            <img
+              src={img.src}
+              alt={img.alt}
+              width={img.w}
+              height={img.h}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[4/5] w-full object-cover object-[center_20%]"
+            />
+          </figure>
+        ))}
+      </div>
+      <p className="mt-2 text-xs text-muted-foreground">Temporary preview images. Replace/confirm with Aidah before public launch.</p>
 
       <h2>Get in touch</h2>
       <ContactChannels />

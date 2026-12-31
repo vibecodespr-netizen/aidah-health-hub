@@ -13,7 +13,6 @@ import {
 import { Button } from "@/components/ui/button";
 import {
   ArticleCard,
-  Placeholder,
   ResourceCard,
   RouteError,
   RouteNotFound,
@@ -77,10 +76,20 @@ function Home() {
         </div>
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
           <div className="absolute -bottom-4 -left-4 h-2/3 w-2/3 rounded-xl bg-coral" aria-hidden />
-          <Placeholder
-            label="Portrait of Aidah — approved photo to be supplied"
-            className="relative aspect-[4/5] rounded-xl shadow-soft"
-          />
+          <figure className="relative">
+            <img
+              src="/images/aidah/aidah-munzatsi-portrait.jpg"
+              alt="Aidah Munzatsi, Kenyan health communicator and journalist"
+              width={607}
+              height={670}
+              fetchPriority="high"
+              decoding="async"
+              className="relative aspect-[4/5] w-full rounded-xl object-cover object-[center_18%] shadow-soft"
+            />
+            <figcaption className="mt-2 text-xs text-muted-foreground">
+              Temporary preview image — pending final sign-off.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
