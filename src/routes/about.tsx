@@ -77,9 +77,24 @@ function Page() {
       <p className="text-sm text-muted-foreground">Preview images — pending final sign-off.</p>
       <div className="not-prose mt-4 grid gap-4 sm:grid-cols-3">
         {[
-          { src: "/images/aidah/aidah-media-1.jpg", alt: "Aidah Munzatsi portrait preview", w: 387, h: 516 },
-          { src: "/images/aidah/aidah-media-2.jpg", alt: "Aidah Munzatsi portrait preview", w: 335, h: 597 },
-          { src: "/images/aidah/aidah-media-3.jpg", alt: "Aidah Munzatsi portrait preview", w: 363, h: 550 },
+          {
+            src: "/images/aidah/aidah-media-1.jpg",
+            alt: "Aidah Munzatsi portrait preview",
+            w: 387,
+            h: 516,
+          },
+          {
+            src: "/images/aidah/aidah-media-2.jpg",
+            alt: "Aidah Munzatsi portrait preview",
+            w: 335,
+            h: 597,
+          },
+          {
+            src: "/images/aidah/aidah-media-3.jpg",
+            alt: "Aidah Munzatsi portrait preview",
+            w: 363,
+            h: 550,
+          },
         ].map((img) => (
           <figure key={img.src} className="overflow-hidden rounded-xl border border-border bg-card">
             <img
@@ -94,7 +109,9 @@ function Page() {
           </figure>
         ))}
       </div>
-      <p className="mt-2 text-xs text-muted-foreground">Temporary preview images. Replace/confirm with Aidah before public launch.</p>
+      <p className="mt-2 text-xs text-muted-foreground">
+        Temporary preview images — pending final sign-off.
+      </p>
 
       <h2>Get in touch</h2>
       <ContactChannels />

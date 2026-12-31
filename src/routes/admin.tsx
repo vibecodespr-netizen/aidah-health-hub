@@ -82,10 +82,7 @@ function AdminPage() {
       <>
         <PageHeader eyebrow="Admin" title="Admin dashboard" lead="This area is private." />
         <div className="shell py-12">
-          <Notice tone="warn" title="Supabase not configured">
-            Add your Supabase URL and publishable key in <code>src/config/backend.ts</code>, then
-            run <code>docs/supabase-setup.sql</code>.
-          </Notice>
+          <p className="text-muted-foreground">The admin dashboard is currently unavailable.</p>
         </div>
       </>
     );
@@ -143,10 +140,6 @@ function AdminPage() {
               )}
             </Button>
           </form>
-          <p className="mt-4 text-sm text-muted-foreground">
-            After creating your user in Supabase, give yourself the admin role as shown in{" "}
-            <code>docs/supabase-setup.sql</code>.
-          </p>
         </div>
       </>
     );
@@ -161,11 +154,9 @@ function AdminPage() {
           lead="You are signed in, but this account does not have an admin role."
         />
         <div className="shell py-12 space-y-4">
-          <Notice tone="warn" title="Role required">
-            Ask an admin to set your role to <code>admin</code>, <code>editor</code> or{" "}
-            <code>reviewer</code> in the <code>profiles</code> table.
-          </Notice>
-          <p className="text-sm text-muted-foreground">Signed in as {profile.email}</p>
+          <p className="text-muted-foreground">
+            This account does not have access to the admin dashboard.
+          </p>
           <Button variant="outline" onClick={onLogout}>
             <LogOut className="size-4" aria-hidden /> Sign out
           </Button>
@@ -389,10 +380,7 @@ function SocialManager() {
       </div>
       {msg ? <p className="text-sm text-muted-foreground">{msg}</p> : null}
       {rows.length === 0 ? (
-        <p className="text-muted-foreground">
-          No social link rows yet. Add them in Supabase Table Editor (table:{" "}
-          <code>social_links</code>).
-        </p>
+        <p className="text-muted-foreground">No official social links yet.</p>
       ) : (
         <div className="grid gap-4">
           {rows.map((r, i) => (
@@ -501,8 +489,7 @@ function ClinicsManager() {
         <div>
           <h2 className="text-2xl">Health directory</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            Only verified, published facilities appear on the public site. Add/edit facility details
-            in Supabase Table Editor.
+            Only verified, published facilities appear on the public site.
           </p>
         </div>
         <Button variant="outline" size="sm" onClick={() => void load()}>
