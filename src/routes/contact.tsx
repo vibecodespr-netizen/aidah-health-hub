@@ -11,11 +11,18 @@ export const Route = createFileRoute("/contact")({
 
 function Page() {
   return (
-    <ProsePage eyebrow="Contact" title="Reach Aidah through her confirmed channels" lead="Use the form below or the confirmed contact details. For partnerships and speaking, the Work With Aidah page has a fuller brief.">
+    <ProsePage
+      eyebrow="Contact"
+      title="Reach Aidah through her confirmed channels"
+      lead="Use the form below or the confirmed contact details. For partnerships and speaking, the Work With Aidah page has a fuller brief."
+    >
       <ContactForm />
       <h2>Confirmed contact details</h2>
       <ContactChannels />
-      <Notice tone="warn" title="Not for medical emergencies">Aidah cannot give personal medical advice. If you are unwell, please visit a health facility.</Notice>
+      <Notice tone="warn" title="Not for medical emergencies">
+        Aidah cannot give personal medical advice. If you are unwell, please visit a health
+        facility.
+      </Notice>
     </ProsePage>
   );
 }

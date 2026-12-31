@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="HIV Prevention &amp; Awareness">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F8F7F2"/><stop offset="100%" stop-color="#EAF1EF"/></linearGradient>
+  <style>
+    .label{font:600 34px Georgia, 'Times New Roman', serif; fill:#173F3A;}
+    .sub{font:500 18px Arial, Helvetica, sans-serif; fill:#155E63; letter-spacing:3px;}
+  </style>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="980" cy="160" r="220" fill="#D47A63" fill-opacity="0.10"/>
+<circle cx="180" cy="680" r="260" fill="#155E63" fill-opacity="0.07"/>
+<circle cx="1080" cy="700" r="180" fill="#173F3A" fill-opacity="0.05"/>
+<g opacity="0.18" stroke="#155E63" stroke-width="1.5" fill="none">
+  <path d="M0 620 C200 560 320 700 520 640 S820 520 1200 580"/>
+  <path d="M0 660 C220 600 340 740 540 680 S840 560 1200 620"/>
+</g>
+<g transform="translate(760 190)"><path d="M170 300 C80 236 24 180 24 116 C24 52 72 8 134 8 C170 8 200 26 224 56 C248 26 278 8 314 8 C376 8 424 52 424 116 C424 180 368 236 278 300 L224 350 Z" fill="#D47A63" fill-opacity="0.10"/></g>
+<g transform="translate(800 220)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 280 C70 220 18 170 18 110 C18 50 62 8 120 8 C154 8 182 25 204 54 C226 25 254 8 288 8 C346 8 390 50 390 110 C390 170 338 220 258 280 L204 330 Z" stroke="#155E63" stroke-width="10" fill="#F8F7F2" fill-opacity="0.7"/>
+    <path d="M204 78 L204 235 M128 156 L280 156" stroke="#D47A63" stroke-width="14"/>
+    <path d="M92 292 L132 292 L156 246 L186 332 L214 266 L236 292 L320 292" stroke="#173F3A" stroke-width="9"/>
+  </g>
+<text x="96" y="650" class="sub">AIDAH MUNZATSI  ·  HEALTH EDUCATION</text>
+<text x="96" y="700" class="label">HIV Prevention &amp; Awareness</text>
+</svg>
